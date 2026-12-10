@@ -1,5 +1,5 @@
 #using latest processor
-ARG IPED_VERSION=processor_20261209_snapshot
+ARG IPED_VERSION=processor_20261210_snapshot2
 FROM golang:alpine as builder
 WORKDIR /go/src/app
 COPY . .
